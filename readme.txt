@@ -1,6 +1,6 @@
                        Galactix fuse
                           
-                       Version 0.9
+                       Version 0.9.1
 
             Galactix resource extraction tool by Popov Evgeniy Alekseyevich
 
@@ -76,3 +76,4 @@ Version history.
 0.8.8-0.8.9: The small changes.
 0.8.9.1: The documentation has been updated.
 0.9: The file processing has been improved.
+0.9.1: The small changes.

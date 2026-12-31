@@ -27,11 +27,11 @@ int main(int argc, char *argv[])
  switch (argc)
  {
   case 1:
-  puts("You must give a target file name and an output path as the command-line arguments!");
+  show_error("You must give a target file name and an output path as the command-line arguments!");
   exit(COMMAND_LINE_ARGUMENTS_ERROR);
   break;
   case 2:
-  puts("You don't give the output path");
+  show_error("You don't give the output path");
   exit(COMMAND_LINE_ARGUMENTS_ERROR);
   break;
   case 3:
@@ -41,7 +41,7 @@ int main(int argc, char *argv[])
   puts("The work has been finished");
   break;
   default:
-  puts("You gave too many command-line arguments");
+  show_error("You gave too many command-line arguments");
   exit(COMMAND_LINE_ARGUMENTS_ERROR);
   break;
  }
@@ -51,8 +51,8 @@ int main(int argc, char *argv[])
 void show_intro()
 {
  putchar('\n');
- puts("Galactix fuse 0.9");
- puts("Galactix resource extraction tool by Popov Evgeniy Alekseyevich. 2022-2026 years");
+ puts("Galactix fuse 0.9.1");
+ puts("Galactix resource extraction tool by Popov Evgeniy Alekseyevich. 2022-2027 years");
  puts("This tool is intended for Galactix version 1.3");
  puts("This software is distributed under the GNU GENERAL PUBLIC LICENSE (version 2 or later) terms");
  putchar('\n');
